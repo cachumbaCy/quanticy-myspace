@@ -1,0 +1,167 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Perfil do DJ Raio Laser</title>
+<meta name="claude:search" content="Cartão de perfil retrô no estilo das redes sociais dos anos 90, com foto em pixel art, humor, status online e um player que leva para uma playlist do YouTube. Fundo estrelado e visual de página pessoal antiga.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;700&display=swap">
+<style>
+/* Layout: uma coluna estreita centralizada com o cartão e o player sobre o céu estrelado */
+:root{
+  color-scheme: dark;
+  --sky:#000000;
+  --sky2:#1c0003;
+  --panel:#ffffff;
+  --ink:#111111;
+  --head:#d10a1e;
+  --head-ink:#ffffff;
+  --link:#d10a1e;
+  --accent:#ff2a3a;
+  --border:#d10a1e;
+  --led:#ff2a3a;
+  --f-display:"Pixelify Sans","Courier New",monospace;
+  --f-body:Verdana,Tahoma,"DejaVu Sans",sans-serif;
+}
+*{box-sizing:border-box}
+body{
+  background:var(--sky);
+  background-image:
+    radial-gradient(1.5px 1.5px at 20px 30px,#fff 50%,transparent 51%),
+    radial-gradient(1px 1px at 70px 90px,#ff2a3a 50%,transparent 51%),
+    radial-gradient(2px 2px at 120px 50px,#ff5c66 50%,transparent 51%),
+    radial-gradient(1px 1px at 160px 130px,#fff 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 40px 150px,#fff 50%,transparent 51%),
+    linear-gradient(180deg,var(--sky),var(--sky2));
+  background-size:180px 180px,180px 180px,180px 180px,180px 180px,180px 180px,100% 100%;
+  background-attachment:fixed;
+  color:var(--ink);
+  font:12px/1.45 var(--f-body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:40px;
+  min-height:100vh;
+}
+a{color:var(--link)}
+a:focus-visible,button:focus-visible{outline:3px dashed var(--accent);outline-offset:2px}
+.wrap{max-width:340px;margin:0 auto;display:grid;gap:12px}
+
+.box{background:var(--panel);border:1px solid var(--border);min-width:0}
+.box h2{margin:0;background:var(--head);color:var(--head-ink);font:700 13px/1 var(--f-display);padding:6px 8px;letter-spacing:.5px}
+.box .in{padding:8px}
+
+.who h1{margin:0 0 6px;font:700 22px/1.1 var(--f-display);color:var(--ink);word-break:break-word}
+.who .row{display:flex;gap:10px}
+.photo{flex:0 0 120px;border:3px double var(--border);background:#fff;padding:3px}
+.photo canvas{display:block;width:100%;height:auto;image-rendering:pixelated}
+.who .meta{font-size:11px;display:grid;gap:3px;align-content:start;min-width:0}
+.online{display:inline-flex;align-items:center;gap:4px;font-weight:700;color:var(--head)}
+.online i{width:12px;height:12px;background:var(--led);border:1px solid #7a0010;display:inline-block;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.mood{margin-top:8px;font-size:11px}
+.mood b{color:var(--head)}
+.viewlinks{font-size:11px;margin-top:6px}
+
+.player{background:linear-gradient(#2b2b2b,#0b0b0b);border:2px outset #555;padding:8px;color:#fff;font-size:11px}
+.screen{background:#140002;color:var(--led);font:12px/1.3 var(--f-display);padding:6px;border:2px inset #777;display:flex;justify-content:space-between;gap:8px;align-items:center}
+.screen .t{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0}
+.eq{display:flex;gap:2px;align-items:flex-end;height:18px;flex:0 0 auto}
+.eq b{width:4px;background:var(--led);height:3px;transition:height .08s}
+.controls{display:flex;gap:6px;margin-top:6px;align-items:center;flex-wrap:wrap}
+.btn{font:11px var(--f-body);background:#eee;border:2px outset #ddd;padding:2px 8px;cursor:pointer;color:#000;min-width:34px}
+.btn:active{border-style:inset}
+.bar{flex:1 1 100px;height:8px;border:1px inset #777;background:#333;position:relative;min-width:80px}
+.bar i{position:absolute;inset:0 auto 0 0;width:0;background:var(--led)}
+.tracks{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:2px}
+.tracks button{all:unset;cursor:pointer;display:block;width:100%;padding:2px 4px;font-size:11px}
+.tracks button[aria-current="true"]{background:var(--head);color:#fff}
+.tracks button:focus-visible{outline:2px dashed var(--accent)}
+
+.yt{text-decoration:none;display:inline-block;padding:4px 10px;font-weight:700}
+@media (prefers-reduced-motion:reduce){.online i{animation:none}}
+</style>
+
+<div class="wrap">
+  <section class="box who">
+    <div class="in">
+      <h1>~*@cymaralti*~</h1>
+      <div class="row">
+        <div class="photo"><img id="me" src="https://pin.it/3HLAIcyaZ" alt="Foto do perfil" style="display:block;width:100%;aspect-ratio:1;object-fit:cover"></div>
+        <div class="meta">
+          <span>"nacionalista fudido"</span>
+          <span>Masculino</span>
+          <span>¿? anos</span>
+          <span>centro oeste</span>
+          <span>Brasil</span>
+          <span class="online"><i aria-hidden="true"></i> ONLINE AGORA!</span>
+        </div>
+      </div>
+      <div class="mood"><b>filme preferido:</b>la haine, pulp fiction <b>Ouvindo:</b> kmfdm: megalomaniac <b>anime preferido:</b> cowboy bebop</div>
+      <div class="viewlinks">Ver: <a href="#">Fotos</a> | <a href="#">Vídeos</a></div>
+      <a href="https://discord.com/users/1580590396373860524" target="_blank" rel="noopener" style="display:inline-block;margin-top:8px;padding:4px 10px;background:#d10a1e;color:#fff;border:2px outset #ff5c66;font:700 12px 'Pixelify Sans',monospace;text-decoration:none">★ Me chama no Discord ★</a>
+    </div>
+  </section>
+
+  <section class="box" id="player">
+    <h2>♫ Música do perfil</h2>
+    <div class="in">
+      <div class="player">
+        <div class="screen">
+          <span class="t">▶ Playlist "Msc"</span>
+          <span class="eq" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b></span>
+        </div>
+        <div class="controls">
+          <a class="btn yt" href="https://www.youtube.com/playlist?list=PL7mY_p9lYtlVGjIeNhLEW3tDZQSISQgOr" target="_blank" rel="noopener">▶ Ouvir no YouTube</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+(function(){
+  const $ = s => document.querySelector(s);
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- foto em pixel art ---------- */
+  function rng(seed){let h=2166136261;for(const c of seed){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return()=>{h^=h<<13;h^=h>>>17;h^=h<<5;return((h>>>0)%10000)/10000}}
+  function drawAvatar(cv,seed){
+    const r=rng(seed),n=16,ctx=cv.getContext('2d');
+    cv.width=n;cv.height=n;
+    const hue=Math.floor(r()*360);
+    const bg='#ffffff',skin=['#f2c9a0','#d9a273','#a8693f','#7a4a2a','#ffdfc4'][Math.floor(r()*5)];
+    r();r();r();
+    const hair='#111111',shirt='#d10a1e';
+    ctx.fillStyle=bg;ctx.fillRect(0,0,n,n);
+    const s=n/8;
+    const px=(x,y,c)=>{ctx.fillStyle=c;ctx.fillRect(x*s,y*s,s,s);ctx.fillRect((7-x)*s,y*s,s,s)};
+    for(let y=1;y<6;y++)for(let x=1;x<4;x++)px(x,y,skin);
+    for(let x=1;x<4;x++)px(x,1,hair);
+    if(r()>.4)px(1,2,hair);
+    if(r()>.5){px(0,1,hair);px(0,2,hair);px(0,3,hair)}
+    px(2,3,'#111');
+    if(r()>.6){for(let x=1;x<4;x++)px(x,3,'#111');px(2,3,'#4af')}
+    ctx.fillStyle='#b0303a';ctx.fillRect(3*s,5*s-s/2,2*s,s/2);
+    for(let x=0;x<4;x++){px(x,6,shirt);px(x,7,shirt)}
+    ctx.fillStyle='#ffffff';ctx.fillRect(n/2-1,n-3,2,2);
+  }
+ const fotos = ['https://pin.it/4ON9pnsty', 'https://pin.it/4N3A8qqsB', 'https://pin.it/49OH2Fbz4'];
+let f = 0;
+setInterval(() => { f = (f + 1) % fotos.length; $('#me').src = fotos[f]; }, 4000);
+
+})();
+</script>
+  
+  <div id="popup" style="position:fixed;inset:0;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;z-index:100;padding:16px">
+  <div style="background:#fff;border:2px outset #ff5c66;max-width:320px;width:100%;font-family:Verdana,sans-serif">
+    <div style="background:#d10a1e;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:4px 6px;font:700 13px 'Pixelify Sans',monospace">
+      <span>★ Bem-vindo(a)! ★</span>
+      <button onclick="document.getElementById('popup').remove()" aria-label="Fechar" style="background:#eee;border:2px outset #ddd;font-weight:700;cursor:pointer;padding:0 6px">X</button>
+    </div>
+    <img src="https://pin.it/68P757fky" alt="GIF de boas-vindas" style="display:block;width:100%">
+    <div style="padding:8px;text-align:center">
+      <button onclick="document.getElementById('popup').remove()" style="background:#eee;border:2px outset #ddd;padding:3px 14px;cursor:pointer">OK!</button>
+    </div>
+  </div>
+</div>
+
+</body></html>
